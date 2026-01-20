@@ -1,0 +1,79 @@
+/* 全局: 沉稳、治愈、自然 */
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    background-color: #081c15; /* 深森林绿 */
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; /* 现代洁净字体 */
+    color: #d8f3dc; /* 极淡的薄荷白 */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.container { max-width: 600px; padding: 20px; }
+
+.sub-text {
+    font-size: 0.8rem;
+    letter-spacing: 3px;
+    color: #95d5b2; /* 嫩芽绿 */
+    margin-bottom: 35px;
+    font-weight: 600;
+}
+
+h1 {
+    font-size: 2.8rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #fff;
+    line-height: 1.1;
+    letter-spacing: -1px;
+}
+
+.description {
+    font-size: 1.1rem;
+    line-height: 1.5;
+    color: #b7e4c7;
+    margin-bottom: 50px;
+    font-weight: 300;
+}
+
+/* 按钮: 实心强调，充满生机 */
+.enter-btn {
+    display: inline-block;
+    padding: 18px 50px;
+    background-color: #2d6a4f; /* 较亮的绿色背景 */
+    color: #fff;
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+.enter-btn:hover {
+    background-color: #40916c;
+    transform: translateY(-3px); /* 向上生长 */
+    box-shadow: 0 15px 30px rgba(45, 106, 79, 0.4);
+}
+
+.security-note {
+    margin-top: 25px;
+    font-size: 0.75rem;
+    color: #52b788;
+    letter-spacing: 0.5px;
+}
+
+/* 动画定义 */
+.fade-in { opacity: 0; animation: riseUp 1.2s forwards; }
+.delay-1 { animation-delay: 0.3s; }
+.delay-2 { animation-delay: 1.0s; }
+
+/* 向上浮现动画，寓意生长 */
+@keyframes riseUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
